@@ -1,4 +1,4 @@
-GTDB-Tk is implemented in the Snakefile as follows:
+`GTDB-Tk` is implemented in the Snakefile as follows:
 
 ```
 rule GTDBtk:
