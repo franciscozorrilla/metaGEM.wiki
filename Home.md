@@ -13,7 +13,7 @@ You can find answers to FAQs [here](https://github.com/franciscozorrilla/metaGEM
 ## Workflow
 ![](https://user-images.githubusercontent.com/35606471/103545679-ceb71580-4e99-11eb-9862-084115121980.jpeg)
 
-In the following pages of documentation we look "under the hood" of the Snakefile and discuss implementation details. For a more hands demonstration of *how* to use `metaGEM` please see the tutorial above.
+In the following pages of documentation we look "under the hood" of the Snakefile and discuss implementation details. For a more hands on demonstration of *how* to use `metaGEM` please see the tutorial above.
 
 ### Core
 
