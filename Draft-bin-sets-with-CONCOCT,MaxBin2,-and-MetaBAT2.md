@@ -1,8 +1,8 @@
-metaGEM uses well established binners to generate three draft bins sets which are later de-replicated.
+`metaGEM` uses well established binners to generate three draft bins sets which are later de-replicated.
 
 First, we need to generate contig coverage information across samples by mapping each set of paired end reads to each generated assembly.
 
-By default metaGEM will generate the input for the individual binners using the `crossMap` Snakefile rule as follows:
+By default `metaGEM` will generate the input for the individual binners using the `crossMap` Snakefile rule as follows:
 
 ```
 rule crossMap:  
@@ -81,7 +81,7 @@ This works well for small-to-medium-sized datasets, where there are approximatel
 
 Next we can run each individual binner using contig coverage information across all samples in the dataset.
 
-CONCOCT is implemented as follows:
+`CONCOCT` is implemented as follows:
 
 ```
 rule concoct:
@@ -122,7 +122,7 @@ rule concoct:
         """
 ```
 
-MaxBin2 is implemented as follows:
+`MaxBin2` is implemented as follows:
 
 ```
 rule maxbinCross:
@@ -153,7 +153,7 @@ rule maxbinCross:
         """
 ```
 
-MetaBAT2 is implemented as follows:
+`MetaBAT2` is implemented as follows:
 
 ```
 rule metabatCross:
