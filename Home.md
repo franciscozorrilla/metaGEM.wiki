@@ -2,7 +2,7 @@
 
 ## What is metaGEM?
 
-metaGEM is a Snakemake-based workflow to generate high quality metagenome assembled genomes from short read paired-end data, reconstruct genome scale metabolic models, and perform community metabolic interaction simulations on high performance computing clusters.
+metaGEM is a Snakemake-based workflow to generate high quality metagenome assembled genomes from short read paired-end data, reconstruct genome scale metabolic models, and perform community metabolic interaction simulations on high performance computing clusters. In the metaGEM publication we apply the workflow to lab culture, human gut, plant associated, bulk soil, and TARA oceans metagenomic samples.
 
 ## Tutorial
 
@@ -32,3 +32,14 @@ Bonus:
 ## Frequently asked questions
 
 You can find answers to FAQs [here](https://github.com/franciscozorrilla/metaGEM/wiki/FAQs).
+
+
+## Please cite
+
+While the metaGEM publication is currently in the second round of revision please cite the pre-print if you use our pipeline in your research:
+
+```
+metaGEM: reconstruction of genome scale metabolic models directly from metagenomes
+Francisco Zorrilla, Kiran R. Patil, Aleksej Zelezniak
+bioRxiv 2020.12.31.424982; doi: https://doi.org/10.1101/2020.12.31.424982 
+```
