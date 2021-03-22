@@ -11,7 +11,7 @@ A detailed tutorial of the metaGEM core workflow is demonstrated [here](https://
 
 Core:
 
-0. [metaGEM setup](https://github.com/franciscozorrilla/metaGEM/wiki/0.-metaGEM-setup)
+0. [metaGEM setup](https://github.com/franciscozorrilla/metaGEM/wiki/metaGEM-setup)
 1. [Quality filter reads with fastp](https://github.com/franciscozorrilla/metaGEM/wiki/1.-Quality-filter-reads-with-fastp)
 2. [Assembly with megahit](https://github.com/franciscozorrilla/metaGEM/wiki/2.-Assembly-with-megahit)
 3. [Draft bin sets with CONCOCT, MaxBin2, and MetaBAT2](https://github.com/franciscozorrilla/metaGEM/wiki/3.-Draft-bin-sets-with-CONCOCT,MaxBin2,-and-MetaBAT2)
