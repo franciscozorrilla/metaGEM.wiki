@@ -6,3 +6,7 @@ metaGEM is a Snakemake-based workflow to generate high quality metagenome assemb
 
 ## Workflow
 ![](https://user-images.githubusercontent.com/35606471/103545679-ceb71580-4e99-11eb-9862-084115121980.jpeg)
+
+## Frequently asked questions
+
+You can find answers to FAQs [here](https://github.com/franciscozorrilla/metaGEM/wiki/FAQs).
