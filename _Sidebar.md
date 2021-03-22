@@ -1,3 +1,4 @@
+## Workflow
 ### Core
 0. [metaGEM setup](https://github.com/franciscozorrilla/metaGEM/wiki/metaGEM-setup)
 1. [Quality filter reads with fastp](https://github.com/franciscozorrilla/metaGEM/wiki/Quality-filter-reads-with-fastp)
