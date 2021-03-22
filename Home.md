@@ -4,7 +4,7 @@
 
 ## Setup
 
-The fastest way for you to start submitting jobs with metaGEM is to follow this [automated setup guide](https://github.com/franciscozorrilla/metaGEM/wiki/Automated-metaGEM-setup). If you want to have more control over the software installed you can alternatively follow this [manual setup guide](https://github.com/franciscozorrilla/metaGEM/wiki/Manual-metaGEM-setup).
+The fastest way for you to start submitting jobs with `metaGEM` is to follow this [automated setup guide](https://github.com/franciscozorrilla/metaGEM/wiki/Automated-metaGEM-setup). If you want to have more control over the software installed you can alternatively follow this [manual setup guide](https://github.com/franciscozorrilla/metaGEM/wiki/Manual-metaGEM-setup).
 
 ## Tutorial
 
