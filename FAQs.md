@@ -1,6 +1,6 @@
 ### Why did you develop metaGEM?
 
-We developed metaGEM as a workflow to generate and simulate prokaryotic genome scale metabolic models directly from metagenomic data.
+We developed metaGEM as a workflow to generate and simulate community level metabolic exchanges between prokaryotic genome scale metabolic models directly from metagenomic data.
 
 ### Why the name metaGEM?
 
