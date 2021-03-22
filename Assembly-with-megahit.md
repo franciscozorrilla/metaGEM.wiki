@@ -1,4 +1,4 @@
-The megahit assembly rule is implemented in the main Snakefile as follows:
+The `megahit` assembly rule is implemented in the main Snakefile as follows:
 
 ```
 rule megahit:
