@@ -4,6 +4,7 @@
 * [Tutorial](https://github.com/franciscozorrilla/unseenbio_metaGEM)
 * [FAQs](https://github.com/franciscozorrilla/metaGEM/wiki/FAQs)
 ## Key Files
+* [metaGEM.sh parser](https://github.com/franciscozorrilla/metaGEM/wiki/metaGEM.sh-parser)
 * [Snakefile](https://github.com/franciscozorrilla/metaGEM/wiki/Snakefile)
 * [config.yaml](https://github.com/franciscozorrilla/metaGEM/wiki/Snakefile-config)
 * [cluster_config.json](https://github.com/franciscozorrilla/metaGEM/wiki/Cluster-config)
