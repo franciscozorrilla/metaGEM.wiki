@@ -1,6 +1,6 @@
 ## Resources
-* [Automated metaGEM setup](https://github.com/franciscozorrilla/metaGEM/wiki/metaGEM-setup)
-* [Manual metaGEM setup](https://github.com/franciscozorrilla/metaGEM/wiki/metaGEM-setup-manual)
+* [Automated metaGEM setup](https://github.com/franciscozorrilla/metaGEM/wiki/Automated-metaGEM-setup)
+* [Manual metaGEM setup](https://github.com/franciscozorrilla/metaGEM/wiki/Manual-metaGEM-setup)
 * [Tutorial](https://github.com/franciscozorrilla/unseenbio_metaGEM)
 * [FAQs](https://github.com/franciscozorrilla/metaGEM/wiki/FAQs)
 ## Workflow
