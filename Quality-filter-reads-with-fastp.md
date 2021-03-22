@@ -1,4 +1,4 @@
-The quality filtering is implemented in the main Snakefile as follows:
+The quality filtering is implemented using fastp in the main Snakefile as follows:
 
 ```
 rule qfilter:
