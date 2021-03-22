@@ -1,5 +1,6 @@
 ## Resources
-### [Tutorial](https://github.com/franciscozorrilla/unseenbio_metaGEM)
+* [Tutorial](https://github.com/franciscozorrilla/unseenbio_metaGEM)
+* [FAQs](https://github.com/franciscozorrilla/metaGEM/wiki/FAQs)
 ## Workflow
 ### Core
 0. [metaGEM setup](https://github.com/franciscozorrilla/metaGEM/wiki/metaGEM-setup)
