@@ -24,35 +24,6 @@ This script will set up 3 conda environments, `metagem`, `metawrap`, and `prokka
 
 Unfortunately `CPLEX` cannot be automatically installed in the `env_setup.sh` script, you must install this dependency manually within the metagem conda environment. GEM reconstruction and GEM community simulations require the `IBM CPLEX solver`, which is [free to download with an academic license](https://www.ibm.com/academic/home). Refer to the [`CarveMe`](https://carveme.readthedocs.io/en/latest/installation.html) and [`SMETANA`](https://smetana.readthedocs.io/en/latest/installation.html) installation instructions for further information or troubleshooting. Note: `CPLEX v.12.8` is recommended.
 
-## Manual installation
-
-You can manually set up the environments with the following chunks of code.
-
-### `metaGEM`
-
-```
-conda create -n metagem mamba
-source activate metagem
-mamba install python snakemake fastp megahit bwa samtools=1.9 kallisto concoct=1.1 metabat2 maxbin2 gtdbtk eukrep eukcc smeg motus
-pip install --user memote carveme smetana
-```
-
-### `metaWRAP`
-
-```
-conda create -n metawrap
-source activate metawrap
-conda install -c ursky metawrap-mg=1.3.2
-```
-
-### `prokka-roary`
-
-```
-conda create -n prokkaroary
-source activate prokkaroary
-conda install prokka roary
-```
-
 ## Testing your installation
 
 To make sure that the basics have been properly configured, you can try running some simple Snakefile rules using the `metaGEM.sh` parser.
