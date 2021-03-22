@@ -6,6 +6,10 @@ metaGEM is a Snakemake-based workflow designed to generate high quality metageno
 
 A detailed tutorial of the metaGEM core workflow is demonstrated [here](https://github.com/franciscozorrilla/unseenbio_metaGEM).
 
+## Frequently asked questions
+
+You can find answers to FAQs [here](https://github.com/franciscozorrilla/metaGEM/wiki/FAQs).
+
 ## Workflow
 ![](https://user-images.githubusercontent.com/35606471/103545679-ceb71580-4e99-11eb-9862-084115121980.jpeg)
 
@@ -26,11 +30,6 @@ A detailed tutorial of the metaGEM core workflow is demonstrated [here](https://
 9. [Growth rate estimation](https://github.com/franciscozorrilla/metaGEM/wiki/Growth-rate-estimation)
 10. [Pangenome analysis based on MAGs](https://github.com/franciscozorrilla/metaGEM/wiki/Pangenome-analysis-based-on-MAGs)
 11. [Eukaryotic draft bins with EukRep and EukCC](https://github.com/franciscozorrilla/metaGEM/wiki/Eukaryotic-draft-bins-with-EukRep-and-EukCC)
-
-## Frequently asked questions
-
-You can find answers to FAQs [here](https://github.com/franciscozorrilla/metaGEM/wiki/FAQs).
-
 
 ## Please cite
 
