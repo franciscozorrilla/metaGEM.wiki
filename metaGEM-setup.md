@@ -10,23 +10,25 @@ bash env_setup.sh
 
 This script will set up 3 conda environments, `metagem`, `metawrap`, and `prokkaroary`, which will be activated as required by Snakemake jobs.
 
-### CheckM
+Please note that you will need to configure the following:
 
-CheckM is used extensively to evaluate the output of various intermediate steps. Although the CheckM package is installed in the `metawrap` environment, the user is required to download the CheckM database and run `checkm data setRoot <db_dir>` as outlined in the [CheckM installation guide](https://github.com/Ecogenomics/CheckM/wiki/Installation#how-to-install-checkm).
+### `CheckM` (used within `metaWRAP` modules)
 
-### GTDB-Tk
+`CheckM` is used extensively to evaluate the output of various intermediate steps. Although the `CheckM` package is installed in the `metawrap` environment, the user is required to download the `CheckM` database and run `checkm data setRoot <db_dir>` as outlined in the [`CheckM` installation guide](https://github.com/Ecogenomics/CheckM/wiki/Installation#how-to-install-checkm).
 
-GTDB-Tk is used for taxonomic assignment of MAGs, and requires a database to be downloaded and configured. Please refer to the [installation documentation](https://ecogenomics.github.io/GTDBTk/installing/index.html) for detailed instructions.
+### `GTDB-Tk`
 
-### CPLEX
+`GTDB-Tk` is used for taxonomic assignment of MAGs, and requires a database to be downloaded and configured. Please refer to the [installation documentation](https://ecogenomics.github.io/GTDBTk/installing/index.html) for detailed instructions.
 
-Unfortunately CPLEX cannot be automatically installed in the `env_setup.sh` script, you must install this dependency manually within the metagem conda environment. GEM reconstruction and GEM community simulations require the IBM CPLEX solver, which is [free to download with an academic license](https://www.ibm.com/academic/home). Refer to the [CarveMe](https://carveme.readthedocs.io/en/latest/installation.html) and [SMETANA](https://smetana.readthedocs.io/en/latest/installation.html) installation instructions for further information or troubleshooting. Note: CPLEX v.12.8 is recommended.
+### `CPLEX`
+
+Unfortunately `CPLEX` cannot be automatically installed in the `env_setup.sh` script, you must install this dependency manually within the metagem conda environment. GEM reconstruction and GEM community simulations require the `IBM CPLEX solver`, which is [free to download with an academic license](https://www.ibm.com/academic/home). Refer to the [`CarveMe`](https://carveme.readthedocs.io/en/latest/installation.html) and [`SMETANA`](https://smetana.readthedocs.io/en/latest/installation.html) installation instructions for further information or troubleshooting. Note: `CPLEX v.12.8` is recommended.
 
 ## Manual installation
 
 You can manually set up the environments with the following chunks of code.
 
-### metaGEM
+### `metaGEM`
 
 ```
 conda create -n metagem mamba
@@ -35,7 +37,7 @@ mamba install python snakemake fastp megahit bwa samtools=1.9 kallisto concoct=1
 pip install --user memote carveme smetana
 ```
 
-### metaWRAP
+### `metaWRAP`
 
 ```
 conda create -n metawrap
@@ -43,7 +45,7 @@ source activate metawrap
 conda install -c ursky metawrap-mg=1.3.2
 ```
 
-### prokka-roary
+### `prokka-roary`
 
 ```
 conda create -n prokkaroary
