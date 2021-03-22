@@ -9,7 +9,7 @@ A detailed tutorial of the metaGEM core workflow is demonstrated [here](https://
 ## Workflow
 ![](https://user-images.githubusercontent.com/35606471/103545679-ceb71580-4e99-11eb-9862-084115121980.jpeg)
 
-Core:
+### Core
 
 0. [metaGEM setup](https://github.com/franciscozorrilla/metaGEM/wiki/metaGEM-setup)
 1. [Quality filter reads with fastp](https://github.com/franciscozorrilla/metaGEM/wiki/1.-Quality-filter-reads-with-fastp)
@@ -21,7 +21,7 @@ Core:
 7. [Reconstruct & evaluate genome-scale metabolic models with CarveMe and memote](https://github.com/franciscozorrilla/metaGEM/wiki/7.-Reconstruct-&-evaluate-genome-scale-metabolic-models-with-CarveMe-and-memote)
 8. [Species metabolic coupling analysis with SMETANA](https://github.com/franciscozorrilla/metaGEM/wiki/8.-Species-metabolic-coupling-analysis-with-SMETANA)
 
-Bonus:
+### Bonus
 
 9. [Growth rate estimation with GRiD, SMEG, or CoPTR](https://github.com/franciscozorrilla/metaGEM/wiki/9.-Growth-rate-estimation)
 10. [Pangenome analysis with prokka and roary](https://github.com/franciscozorrilla/metaGEM/wiki/10.-Pangenome-analysis-based-on-MAGs)
