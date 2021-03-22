@@ -46,3 +46,19 @@ conda create -n prokkaroary
 source activate prokkaroary
 conda install prokka roary
 ```
+
+## Testing your installation
+
+To make sure that the basics have been properly configured, you can try running some simple Snakefile rules using the `metaGEM.sh` parser.
+
+For example, if you want to create subfolders for intermediate/result files, one can use:
+
+```
+bash metaGEM.sh -t createFolders
+```
+
+Next, assuming you have downloaded a number of paired end reads into the `dataset` folder, one can organize the folder into sample-specific subfolders using the following:
+
+```
+bash metaGEM.sh -t organizeData
+```
