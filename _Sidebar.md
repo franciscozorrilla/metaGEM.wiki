@@ -13,6 +13,6 @@
 7. [Reconstruct & evaluate genome-scale metabolic models with CarveMe and memote](https://github.com/franciscozorrilla/metaGEM/wiki/Reconstruct-&-evaluate-genome-scale-metabolic-models-with-CarveMe-and-memote)
 8. [Species metabolic coupling analysis with SMETANA](https://github.com/franciscozorrilla/metaGEM/wiki/Species-metabolic-coupling-analysis-with-SMETANA)
 ### Bonus
-9. [Growth rate estimation with GRiD, SMEG, or CoPTR](https://github.com/franciscozorrilla/metaGEM/wiki/Growth-rate-estimation)
-10. [Pangenome analysis with prokka and roary](https://github.com/franciscozorrilla/metaGEM/wiki/Pangenome-analysis-based-on-MAGs)
+9. [Growth rate estimation](https://github.com/franciscozorrilla/metaGEM/wiki/Growth-rate-estimation)
+10. [Pangenome analysis based on MAGs](https://github.com/franciscozorrilla/metaGEM/wiki/Pangenome-analysis-based-on-MAGs)
 11. [Eukaryotic draft bins with EukRep and EukCC](https://github.com/franciscozorrilla/metaGEM/wiki/Eukaryotic-draft-bins-with-EukRep-and-EukCC)
