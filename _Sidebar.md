@@ -1,9 +1,9 @@
 ## Resources
+* [metaGEM setup](https://github.com/franciscozorrilla/metaGEM/wiki/metaGEM-setup)
 * [Tutorial](https://github.com/franciscozorrilla/unseenbio_metaGEM)
 * [FAQs](https://github.com/franciscozorrilla/metaGEM/wiki/FAQs)
 ## Workflow
 ### Core
-0. [metaGEM setup](https://github.com/franciscozorrilla/metaGEM/wiki/metaGEM-setup)
 1. [Quality filter reads with fastp](https://github.com/franciscozorrilla/metaGEM/wiki/Quality-filter-reads-with-fastp)
 2. [Assembly with megahit](https://github.com/franciscozorrilla/metaGEM/wiki/Assembly-with-megahit)
 3. [Draft bin sets with CONCOCT, MaxBin2, and MetaBAT2](https://github.com/franciscozorrilla/metaGEM/wiki/Draft-bin-sets-with-CONCOCT,MaxBin2,-and-MetaBAT2)
