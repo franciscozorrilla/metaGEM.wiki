@@ -12,7 +12,7 @@ rule grid:
         f'{config["path"]["root"]}/benchmarks/{{IDs}}.grid.benchmark.txt'
     shell:
         """
-        set +u;source activate {config[envs][metabagpipes]};set -u
+        set +u;source activate {config[envs][metagem]};set -u
         cp -r {input.bins} {input.R1} {input.R2} $SCRATCHDIR
         cd $SCRATCHDIR
         cat *.gz > $(basename $(dirname {input.bins})).fastq.gz
