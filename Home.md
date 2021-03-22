@@ -35,7 +35,7 @@ In the following pages of documentation we look "under the hood" of the Snakefil
 
 ## Please cite
 
-While the metaGEM publication is currently in the second round of revision please cite the pre-print if you use our pipeline in your research:
+While the `metaGEM` publication is currently in the second round of revision please cite the pre-print if you use our pipeline in your research:
 
 ```
 metaGEM: reconstruction of genome scale metabolic models directly from metagenomes
