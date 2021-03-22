@@ -1,3 +1,4 @@
+### Core
 0. [metaGEM setup](https://github.com/franciscozorrilla/metaGEM/wiki/metaGEM-setup)
 1. [Quality filter reads with fastp](https://github.com/franciscozorrilla/metaGEM/wiki/Quality-filter-reads-with-fastp)
 2. [Assembly with megahit](https://github.com/franciscozorrilla/metaGEM/wiki/Assembly-with-megahit)
@@ -7,6 +8,7 @@
 6. [Relative abundances with bwa](https://github.com/franciscozorrilla/metaGEM/wiki/Relative-abundances-with-bwa-and-samtools)
 7. [Reconstruct & evaluate genome-scale metabolic models with CarveMe and memote](https://github.com/franciscozorrilla/metaGEM/wiki/Reconstruct-&-evaluate-genome-scale-metabolic-models-with-CarveMe-and-memote)
 8. [Species metabolic coupling analysis with SMETANA](https://github.com/franciscozorrilla/metaGEM/wiki/Species-metabolic-coupling-analysis-with-SMETANA)
+### Bonus
 9. [Growth rate estimation with GRiD, SMEG, or CoPTR](https://github.com/franciscozorrilla/metaGEM/wiki/Growth-rate-estimation)
 10. [Pangenome analysis with prokka and roary](https://github.com/franciscozorrilla/metaGEM/wiki/Pangenome-analysis-based-on-MAGs)
 11. [Eukaryotic draft bins with EukRep and EukCC](https://github.com/franciscozorrilla/metaGEM/wiki/Eukaryotic-draft-bins-with-EukRep-and-EukCC)
