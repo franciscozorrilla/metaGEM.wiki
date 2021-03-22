@@ -3,6 +3,10 @@
 * [Manual metaGEM setup](https://github.com/franciscozorrilla/metaGEM/wiki/Manual-metaGEM-setup)
 * [Tutorial](https://github.com/franciscozorrilla/unseenbio_metaGEM)
 * [FAQs](https://github.com/franciscozorrilla/metaGEM/wiki/FAQs)
+## Key Files
+* [Snakefile](https://github.com/franciscozorrilla/metaGEM/wiki/Snakefile)
+* [config.yaml](https://github.com/franciscozorrilla/metaGEM/wiki/Snakefile-config)
+* [cluster_config.json](https://github.com/franciscozorrilla/metaGEM/wiki/Cluster-config)
 ## Workflow
 ### Core
 1. [Quality filter reads with fastp](https://github.com/franciscozorrilla/metaGEM/wiki/Quality-filter-reads-with-fastp)
