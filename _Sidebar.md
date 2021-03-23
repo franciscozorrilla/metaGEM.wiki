@@ -3,6 +3,7 @@
 * [Manual setup](https://github.com/franciscozorrilla/metaGEM/wiki/Manual-setup)
 * [Tutorial](https://github.com/franciscozorrilla/unseenbio_metaGEM)
 * [FAQs](https://github.com/franciscozorrilla/metaGEM/wiki/FAQs)
+* [Active development](https://github.com/franciscozorrilla/metaGEM/wiki/Active-development)
 ## Key Files
 * [metaGEM.sh](https://github.com/franciscozorrilla/metaGEM/wiki/metaGEM-parser)
 * [Snakefile](https://github.com/franciscozorrilla/metaGEM/wiki/Snakefile)
