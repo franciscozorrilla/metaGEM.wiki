@@ -5,7 +5,7 @@ We developed metaGEM as a workflow to generate and simulate community level meta
 ### Why the name metaGEM?
 
 It named after the concept of metagenome-based genome scale metabolic models. 
-It also sounds better than the previous name: metaBAGpipes 👎 
+It also sounds better than the previous name: `metaBAGpipes` 👎 
 
 ### What data files does metaGEM take as input?
 
