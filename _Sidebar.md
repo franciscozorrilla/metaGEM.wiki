@@ -1,6 +1,6 @@
 ## Resources
 * [Quickstart](https://github.com/franciscozorrilla/metaGEM/wiki/Quickstart)
-* [Manual metaGEM setup](https://github.com/franciscozorrilla/metaGEM/wiki/Manual-metaGEM-setup)
+* [Manual setup](https://github.com/franciscozorrilla/metaGEM/wiki/Manual-setup)
 * [Tutorial](https://github.com/franciscozorrilla/unseenbio_metaGEM)
 * [FAQs](https://github.com/franciscozorrilla/metaGEM/wiki/FAQs)
 ## Key Files
