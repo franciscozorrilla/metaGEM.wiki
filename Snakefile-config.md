@@ -5,7 +5,7 @@ The `config.yaml` file looks something like this:
 ```
 path:
     root: /path/to/your/project/folder/on/the/cluster
-    scratch: /path/to/temporary/or/scratch/directory/for/intermediate/files
+    scratch: $SCRATCH_FOLDER_VARIABLE_SPECIFIC_TO_YOUR_CLUSTER
 folder:
     data: dataset
     logs: logs
@@ -32,6 +32,10 @@ envs:
     prokkaroary: prokkaroary
 ```
 
+## Paths
+
+### Root
+
 The `root` path will be automatically set by the `metaGEM.sh` parser to be the current folder you are submitting jobs from. 
 This is where folders will be created to store the generated files:
 
@@ -45,3 +49,7 @@ This is where folders will be created to store the generated files:
 |---assemblies
 ...
 ```
+
+### Scratch
+
+The `scratch` path is cluster specific, and you will likely need to consult your the wiki for your institutions cluster to determine how it should be set. Generally there should be some directory for high I/O jobs, usually called something like `$SCRATCHDIR` or `$TMPDIR` or `$TMP`. The `Snakefile` assumes that this variable has a unique location for each job submission.
