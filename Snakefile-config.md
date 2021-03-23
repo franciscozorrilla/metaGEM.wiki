@@ -5,6 +5,7 @@ The `config.yaml` file looks something like this:
 ```
 path:
     root: /path/to/your/project/folder/on/the/cluster
+    scratch: /path/to/temporary/or/scratch/directory/for/intermediate/files
 folder:
     data: dataset
     logs: logs
