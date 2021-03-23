@@ -4,7 +4,7 @@
 
 ## Quickstart
 
-The fastest way for you to start submitting jobs with `metaGEM` is to follow this [quickstart guide](https://github.com/franciscozorrilla/metaGEM/wiki/Quickstart). If you want to have more control over the software installed you can alternatively follow this [manual setup guide](https://github.com/franciscozorrilla/metaGEM/wiki/Manual-metaGEM-setup).
+The fastest way for you to start submitting jobs with `metaGEM` is to follow this [quickstart guide](https://github.com/franciscozorrilla/metaGEM/wiki/Quickstart). If you want to have more control over the software installed you can alternatively follow this [manual setup guide](https://github.com/franciscozorrilla/metaGEM/wiki/Manual-setup).
 
 ## Tutorial
 
