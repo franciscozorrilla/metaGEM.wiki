@@ -25,4 +25,4 @@ source activate prokkaroary
 conda install prokka roary
 ```
 
-### Note that you will still have to install the three dependencies described in the [automatic metaGEM setup page](https://github.com/franciscozorrilla/metaGEM/wiki/Automated-metaGEM-setup).
+### Note that you will still have to install the three dependencies described in the [quickstart guide](https://github.com/franciscozorrilla/metaGEM/wiki/Quickstart).
