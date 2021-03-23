@@ -1,5 +1,3 @@
-## Manual installation
-
 You can manually set up the environments with the following chunks of code.
 
 ### `metaGEM`
