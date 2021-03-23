@@ -52,4 +52,4 @@ This is where folders will be created to store the generated files:
 
 ### Scratch
 
-The `scratch` path is cluster specific, and you will likely need to consult your the wiki for your institutions cluster to determine how it should be set. Generally there should be some directory for high I/O jobs, usually called something like `$SCRATCHDIR` or `$TMPDIR` or `$TMP`. The `Snakefile` assumes that this variable has a unique location for each job submission.
+The `scratch` path is cluster specific, and you will likely need to consult your the wiki for your institutions cluster to determine how it should be set. Generally there should be some directory for high I/O jobs, usually called something like `$SCRATCHDIR` or `$TMPDIR` or `$TMP`. The `Snakefile` assumes that this variable has a unique location for each job submission. You should *not* set the `scratch` path to be a specific directory if you are submitting jobs in parallel, as this may result in multiple jobs copying and reading files from the same temporary directory and result in errors.
