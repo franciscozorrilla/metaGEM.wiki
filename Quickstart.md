@@ -42,3 +42,13 @@ Next, assuming you have downloaded a number of paired end reads into the `datase
 ```
 bash metaGEM.sh -t organizeData
 ```
+
+## Config files
+
+Make sure to properly configure the following files 
+
+### Snakemake config file `config.yaml`
+`[This file](https://github.com/franciscozorrilla/metaGEM/wiki/Snakefile-config)` handles all the tunable parameters, subfolder names, paths, and more. 
+
+### Cluster config file `cluster_config.json`
+ `[This file](https://github.com/franciscozorrilla/metaGEM/wiki/Cluster-config)` handles parameters for submitting jobs to the cluster workload manager.
