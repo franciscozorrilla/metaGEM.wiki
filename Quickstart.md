@@ -1,3 +1,5 @@
+## Automated installation
+
 Clone this repository to your HPC or local computer and run the `env_setup.sh` script:
 
 ```
