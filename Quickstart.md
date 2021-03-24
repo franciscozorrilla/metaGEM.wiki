@@ -8,11 +8,13 @@ bash env_setup.sh
 
 This script will set up 3 conda environments, `metagem`, `metawrap`, and `prokkaroary`, which will be activated as required by Snakemake jobs.
 
-### Please note that you will need to configure the following to complete the core metaGEM workflow:
+## Tools requiring additional configuration
 
-### 1. CheckM (used within metaWRAP modules)
+Please note that you will need to set up the following tools/databases to run the complete core metaGEM workflow:
 
-`CheckM` is used extensively to evaluate the output of various intermediate steps. Although the `CheckM` package is installed in the `metawrap` environment, the user is required to download the `CheckM` database and run `checkm data setRoot <db_dir>` as outlined in the [`CheckM` installation guide](https://github.com/Ecogenomics/CheckM/wiki/Installation#how-to-install-checkm).
+### 1. CheckM
+
+`CheckM` is used extensively within the `metaWRAP` modules to evaluate the output of various intermediate steps. Although the `CheckM` package is installed in the `metawrap` environment, the user is required to download the `CheckM` database and run `checkm data setRoot <db_dir>` as outlined in the [`CheckM` installation guide](https://github.com/Ecogenomics/CheckM/wiki/Installation#how-to-install-checkm).
 
 ### 2. GTDB-Tk
 
