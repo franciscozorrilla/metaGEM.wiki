@@ -95,3 +95,15 @@ As you can see from the `-t` flag parameter, the job will look into the `config.
 Even worse would be to request 48 cores for a certain task via a `metaGEM.sh` call, but then the `config.yaml` file only specifies 2 cores for that given task. In this case you would be wasting 46 cores and your cluster administrators will be very upset with you.
 
 The moral of the story here is to make sure that when you use the `metaGEM.sh` parser for a particular task, you request the number of cores that is specified in the `config.yaml` file
+
+## params
+
+Contains a list of the parameters used by the various individual tools.
+
+## envs
+
+This simply contains a list of the conda environment names used within the `Snakefile` rules. For example, you will notice that most rules in the `Snakefile` start with activating a certain environment:
+
+```
+set +u;source activate {config[envs][metagem]};set -u;
+```
