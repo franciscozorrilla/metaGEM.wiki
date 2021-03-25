@@ -34,6 +34,8 @@ envs:
     prokkaroary: prokkaroary
 ```
 
+Let's now look at each category in this config file.
+
 ## path
 
 ### root
