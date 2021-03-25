@@ -10,7 +10,7 @@ pip install --user memote carveme smetana
 ```
 
 ### `metaWRAP`
-
+It is best to set up `metaWRAP` in its own isolated environment to prevent version conflicts with `metaGEM`. Note that `metaWRAP v1.3.2` has not migrated from python 2 to python 3 yet.
 ```
 conda create -n metawrap
 source activate metawrap
@@ -18,7 +18,7 @@ conda install -c ursky metawrap-mg=1.3.2
 ```
 
 ### `prokka-roary`
-
+These *bonus* pangenome analysis tools caused version conflicts with the core tools in the `metagem` environment
 ```
 conda create -n prokkaroary
 source activate prokkaroary
