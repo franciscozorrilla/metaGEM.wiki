@@ -45,10 +45,10 @@ bash metaGEM.sh -t organizeData
 
 ## Config files
 
-Make sure to properly configure the following files 
+Make sure to inspect and set up the two config files to ensure smooth `metaGEM` runs:
 
-### Snakemake config file `config.yaml`
-`[This file](https://github.com/franciscozorrilla/metaGEM/wiki/Snakefile-config)` handles all the tunable parameters, subfolder names, paths, and more. 
+### Snakemake configuration 
+The [`config.yaml`](https://github.com/franciscozorrilla/metaGEM/blob/master/config.yaml) handles all the tunable parameters, subfolder names, paths, and more. Please refer to the `config.yaml` [wiki page](https://github.com/franciscozorrilla/metaGEM/wiki/Snakefile-config) for a more in depth look at this config file.
 
-### Cluster config file `cluster_config.json`
- `[This file](https://github.com/franciscozorrilla/metaGEM/wiki/Cluster-config)` handles parameters for submitting jobs to the cluster workload manager.
+### Cluster configuration
+The [`cluster_config.json`](https://github.com/franciscozorrilla/metaGEM/blob/master/cluster_config.json) handles parameters for submitting jobs to the cluster workload manager. Please refer to the `cluster_config.json` [wiki page](https://github.com/franciscozorrilla/metaGEM/wiki/Cluster-config) for a more in depth look at this config file.
