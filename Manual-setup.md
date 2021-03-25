@@ -1,7 +1,7 @@
 You can manually set up the environments with the following chunks of code.
 
 ### `metaGEM`
-
+Conda can take *ages* to solve environment dependencies when installing many tools at once, we can use [mamba](https://github.com/mamba-org/mamba) instead for faster installation:
 ```
 conda create -n metagem mamba
 source activate metagem
