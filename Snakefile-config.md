@@ -32,9 +32,9 @@ envs:
     prokkaroary: prokkaroary
 ```
 
-## `path`
+## path
 
-### `root`
+### root
 
 The `root` path will be automatically set by the `metaGEM.sh` parser to be the current folder you are submitting jobs from. 
 This is where folders will be created to store the generated files:
@@ -50,11 +50,11 @@ This is where folders will be created to store the generated files:
 ...
 ```
 
-### `scratch`
+### scratch
 
 The `scratch` path is cluster specific, and you will likely need to consult your the wiki for your institutions cluster to determine how it should be set. Generally there should be some directory for high I/O jobs, usually called something like `$SCRATCHDIR` or `$TMPDIR` or `$TMP`. The `Snakefile` assumes that this variable has a unique location for each job submission. You should *not* set the `scratch` path to be a specific directory if you are submitting jobs in parallel, as this may result in multiple jobs copying and reading files from the same temporary directory and result in errors.
 
-## `folder`
+## folder
 
 This is simply a list of all the subfolders that are used/created throughout the `metaGEM` workflow. You can generate these folders by running:
 
@@ -62,6 +62,6 @@ This is simply a list of all the subfolders that are used/created throughout the
 metaGEM.sh -t createFolders
 ```
 
-## `scripts`
+## scripts
 
 This contains a list of all the [scripts](https://github.com/franciscozorrilla/metaGEM/tree/master/scripts) or important files present in the `scripts` folder that are used throughout the `metaGEM` workflow.
