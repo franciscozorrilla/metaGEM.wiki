@@ -1,3 +1,5 @@
+## Overview
+
 The `config.yaml` [file](https://github.com/franciscozorrilla/metaGEM/blob/master/config.yaml) contains a list of parameters that are read in by the Snakefile. Instead of editing the Snakefile whenever you want to try to change some parameter, just create a new copy of the `config.yaml` file. Now thats what I call reproducibility.
 
 The `config.yaml` file looks something like this:
