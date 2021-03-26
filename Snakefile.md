@@ -23,7 +23,7 @@ rule nameOfRule:
         """
 ```
 
-The wildcard `{{IDs}}` is expanded based on the sample IDs using the following code:
+The `Snakefile` rules generally make use of [wildcards](https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#wildcards), which are useful for expanding job submissions for all samples in a dataset. The wildcard `{{IDs}}` is expanded based on the sample IDs using the following code at the top of the `Snakefile`:
 
 ```
 import os
@@ -40,7 +40,7 @@ DATA_READS_1 = f'{config["path"]["root"]}/{config["folder"]["data"]}/{{IDs}}/{{I
 DATA_READS_2 = f'{config["path"]["root"]}/{config["folder"]["data"]}/{{IDs}}/{{IDs}}_R2.fastq.gz'
 ```
 
-That is, the Snakefile will search for the folder called `dataset` and will take the sub-folder names to be sample IDs.
+That is, the `Snakefile` will search for the folder called `dataset` and will take the sub-folder names to be sample IDs.
 For practical purposes we usually delete the raw dataset after quality filtering, especially if working with multiple/large datasets, in which case you should replace the `dataset` folder with `qfiltered`, for example.
 
-Note that the root folder is defined in the `config.yaml` file, and is automatically set as the working directory when running the `metaGEM.sh` parser.
+Note that the `root` folder is defined in the `config.yaml` file, and is automatically set as the working directory when running the `metaGEM.sh` parser.
