@@ -28,7 +28,7 @@ elif [ $task == "fastp" ]; then
   fi
 ```
 
-The `submitLocal` or `submitCluster` functions will then use this task-specific string to modify the output of `rule all` in line 22 of the `Snakefile`.
+The `submitLocal` or `submitCluster` functions will then use this task-specific string to modify the output of `rule all` in line 22 of the `Snakefile`. Please refer to the [`Snakefile` wiki page](https://github.com/franciscozorrilla/metaGEM/wiki/Snakefile) for more information.
 
 ```
 # Parse Snakefile rule all (line 22 of Snakefile) input to match output of desired target rule stored in "$string". Note: Hardcoded line number.
@@ -47,15 +47,19 @@ root=$(pwd)
 sed  -i "2s~/.*$~$root~" config.yaml # hardcoded line for root, change the number 2 if any new lines are added to the start of config.yaml
 ```
 
+Please refer to the [`config.yaml` wiki page](https://github.com/franciscozorrilla/metaGEM/wiki/Snakefile-config) for more information.
+
 ### 3. Configuring the `cluster_config.json` file
 
-Finally, the parser prepares the `cluster_config.json` file for job submission by setting the desired resources as defined by user inputs `--cores|-c`, `--mem|-m`, and `--hours|-h`.
+Finally, the parser prepares the `cluster_config.json` file for job submission by setting the desired resources as defined by user inputs `--cores|-c`, `--mem|-m`, and `--hours|-h`. Please refer to the [`cluster_config.json` wiki page](https://github.com/franciscozorrilla/metaGEM/wiki/Cluster-config) for more information.
 
 ### 4. Submitting jobs
 
 After configuring the above mentioned files, the `metaGEM.sh` parser will display the modified `config.yaml` and `cluster_config.json` files for user verification. After the user confirms that the files are properly configured then `metaGEM.sh` performs a [*dry run*](https://snakemake.readthedocs.io/en/stable/executing/cli.html) of the jobs, meaning that it checks that everything is properly configured and rule dependencies can be properly resolved. You will generally get an error message here if the wildcards or `Snakefile` are not properly configured. After the user verifies that the dry run jobs expanded wildcards as expected then the jobs are finally submitted to the cluster workload manager.
 
 ## Usage
+
+You may also refer to the `metaGEM.sh` help message for information regarding flags and available tasks.
 
 ```
 _________________________________________________________________________/\\\\\\\\\\\\___/\\\\\\\\\\\\\\\___/\\\\____________/\\\\_        
