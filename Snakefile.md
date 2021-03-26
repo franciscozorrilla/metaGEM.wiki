@@ -27,7 +27,7 @@ rule nameOfRule:
 
 ## Wildcards
 
-The `Snakefile` rules generally make use of [wildcards](https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#wildcards), which are useful for expanding job submissions for all samples in a dataset. The wildcard `{{IDs}}` is expanded based on the sample IDs using the following code at the top of the `Snakefile`:
+The `Snakefile` rules generally make use of [wildcards](https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#wildcards), which are useful for expanding job submissions for all samples in a dataset. We can easily switch wildcards to expand jobs based on sample IDs, or bin IDs, or GEM IDs, etc. as needed. The wildcard `{{IDs}}` is expanded based on the sample IDs using the following code at the top of the `Snakefile`:
 
 ```
 import os
