@@ -1,3 +1,5 @@
+## Overview
+
 The [Snakefile](https://snakemake.readthedocs.io/en/stable/) is the backbone of the `metaGEM` workflow. This [file](https://github.com/franciscozorrilla/metaGEM/blob/master/Snakefile) is the recipe book that contains all the instructions necessary to take inputs from one bioinformatic tool, process them, and pass them on to the next set of analyses. When experiencing errors, you should always look at what the Snakefile rule is trying to do in order to troubleshoot.
 
 Snakefiles are split into rules, which are structured like this:
@@ -22,6 +24,8 @@ rule nameOfRule:
         # some bash code goes here that probably runs some super fancy algos
         """
 ```
+
+## Wildcards
 
 The `Snakefile` rules generally make use of [wildcards](https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#wildcards), which are useful for expanding job submissions for all samples in a dataset. The wildcard `{{IDs}}` is expanded based on the sample IDs using the following code at the top of the `Snakefile`:
 
