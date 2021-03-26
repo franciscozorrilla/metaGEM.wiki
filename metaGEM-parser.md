@@ -3,9 +3,10 @@
 The purpose of this page is to explain the inner workings of the `metaGEM.sh` parser, which is designed to simplify `metaGEM`'s user experience/interface. Note that the procedures described below are carried out automatically by the `metaGEM.sh` [parser file](https://github.com/franciscozorrilla/metaGEM/blob/master/metaGEM.sh), which orchestrates the submission of jobs on the cluster. 
 
 Most importantly, the parser: 
-1. configures the `Snakefile` to execute the user defined rule
-2. configures the `config.yaml` file to set root path
-3. configures the `cluster_config.json` file based on user input 
+1. Configures the `Snakefile` to execute the user defined rule
+2. Configures the `config.yaml` file to set root path
+3. Configures the `cluster_config.json` file based on user input 
+4. Submits jobs
 
 Each of these operations is discussed in further detail below.
 
@@ -13,7 +14,7 @@ Please see the [tutorial](https://github.com/franciscozorrilla/unseenbio_metaGEM
 
 ![sup_fig1](https://user-images.githubusercontent.com/35606471/112071977-c8ffd080-8b68-11eb-9ffe-ae3bbde69a2b.png)
 
-### Configuring the `Snakefile`
+### 1. Configuring the `Snakefile`
 
 The `metaGEM.sh` parser takes care of modifying the output string of `rule all` at the top of the `Snakefile` in order to expand the wildcards of the desired output rule. This is done because target rules cannot contain wildcards in Snakemake-land. In short, the `metaGEM.sh` parser stores a string associated with recognized user input tasks such as `fastp`, `megahit`, `concoct`, etc. The parser will check the user input for the `--task|-t` flag, and compare that to a list of list of recognized tasks. If the user input task matches the recognized task, then a task-specific string is defined as shown below: 
 
@@ -35,7 +36,7 @@ echo "Parsing Snakefile to target rule: $task ... "
 sed  -i "22s~^.*$~        $string~" Snakefile
 ```
 
-### `config.yaml`
+### 2. Configuring the `config.yaml`
 
 In order for `metaGEM` to be able to find its way around your files/cluster we need to ensure that the `root` directory in the `config.yaml` file is set to the current directory, i.e. whatever location you are running `metaGEM` from. Note that this is done automatically every time you run the `metaGEM.sh` parser with the following code:
 
@@ -46,9 +47,11 @@ root=$(pwd)
 sed  -i "2s~/.*$~$root~" config.yaml # hardcoded line for root, change the number 2 if any new lines are added to the start of config.yaml
 ```
 
-### `cluster_config.json`
+### 3. Configuring the `cluster_config.json`
 
+Finally, the parser prepares the `cluster_config.json` file for job submission by setting the desired resources as defined by user inputs `--cores|-c`, `--mem|-m`, and `--hours|-h`.
 
+### 4. Submitting jobs
 
 ## Usage
 
