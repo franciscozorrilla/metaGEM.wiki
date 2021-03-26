@@ -1,8 +1,8 @@
 The `metaGEM.sh` [parser file](https://github.com/franciscozorrilla/metaGEM/blob/master/metaGEM.sh) orchestrates the submission of jobs on the cluster. 
 Most importantly, it: 
 1. configures the `Snakefile` to execute the user defined rule
-2. configures the `cluster_config.json` file based on user input
-3. configures the `config.yaml` file 
+2. configures the `config.yaml` file to set root path
+3. configures the `cluster_config.json` file based on user input 
 
 Please see the [tutorial](https://github.com/franciscozorrilla/unseenbio_metaGEM) for a demonstration of how to use the `metaGEM.sh` parser.
 
