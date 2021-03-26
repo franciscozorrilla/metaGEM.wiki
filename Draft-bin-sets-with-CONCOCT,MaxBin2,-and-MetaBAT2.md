@@ -1,4 +1,4 @@
-### Generating contig coverage across samples input for binners
+## Generating contig coverage across samples
 
 `metaGEM` uses well established binners to generate three draft bins sets which are later de-replicated.
 
@@ -83,7 +83,7 @@ This works well for small-to-medium-sized datasets, where there are approximatel
 
 Next we can run each individual binner using contig coverage information across all samples in the dataset.
 
-### CONCOCT
+## CONCOCT
 
 `CONCOCT` is implemented as follows:
 
@@ -126,7 +126,7 @@ rule concoct:
         """
 ```
 
-### MaxBin2
+## MaxBin2
 
 `MaxBin2` is implemented as follows:
 
@@ -159,7 +159,7 @@ rule maxbinCross:
         """
 ```
 
-### MetaBAT2
+## MetaBAT2
 
 `MetaBAT2` is implemented as follows:
 
