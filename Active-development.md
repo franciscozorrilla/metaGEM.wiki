@@ -23,3 +23,5 @@ rule package-name:
         package-name -i {input} -o {output}
         """
 ```
+
+Please note that you will not be able to use the `metaGEM.sh` parser to submit jobs for any rules that you create for yourself without adapting the parser first. You will have to manually submit jobs to the cluster or add this rule to the `metaGEM.sh` parser yourself. You are more than welcome to ask us for help doing this.
