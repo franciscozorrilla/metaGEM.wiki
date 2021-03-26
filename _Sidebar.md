@@ -1,3 +1,4 @@
+* [Home](https://github.com/franciscozorrilla/metaGEM/wiki/)
 ## Resources
 * [Quickstart](https://github.com/franciscozorrilla/metaGEM/wiki/Quickstart)
 * [Manual setup](https://github.com/franciscozorrilla/metaGEM/wiki/Manual-setup)
