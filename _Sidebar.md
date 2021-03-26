@@ -1,5 +1,5 @@
-* [Home](https://github.com/franciscozorrilla/metaGEM/wiki/)
 ## Resources
+* [Home](https://github.com/franciscozorrilla/metaGEM/wiki/)
 * [Quickstart](https://github.com/franciscozorrilla/metaGEM/wiki/Quickstart)
 * [Manual setup](https://github.com/franciscozorrilla/metaGEM/wiki/Manual-setup)
 * [Tutorial](https://github.com/franciscozorrilla/unseenbio_metaGEM)
