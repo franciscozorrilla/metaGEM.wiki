@@ -36,7 +36,7 @@ echo "Parsing Snakefile to target rule: $task ... "
 sed  -i "22s~^.*$~        $string~" Snakefile
 ```
 
-### 2. Configuring the `config.yaml`
+### 2. Configuring the `config.yaml` file
 
 In order for `metaGEM` to be able to find its way around your files/cluster we need to ensure that the `root` directory in the `config.yaml` file is set to the current directory, i.e. whatever location you are running `metaGEM` from. Note that this is done automatically every time you run the `metaGEM.sh` parser with the following code:
 
@@ -47,11 +47,13 @@ root=$(pwd)
 sed  -i "2s~/.*$~$root~" config.yaml # hardcoded line for root, change the number 2 if any new lines are added to the start of config.yaml
 ```
 
-### 3. Configuring the `cluster_config.json`
+### 3. Configuring the `cluster_config.json` file
 
 Finally, the parser prepares the `cluster_config.json` file for job submission by setting the desired resources as defined by user inputs `--cores|-c`, `--mem|-m`, and `--hours|-h`.
 
 ### 4. Submitting jobs
+
+After configuring the above mentioned files, the `metaGEM.sh` parser will display the modified `config.yaml` and `cluster_config.json` files for user verification. After the user confirms that the files are properly configured then `metaGEM.sh` performs a [*dry run*](https://snakemake.readthedocs.io/en/stable/executing/cli.html) of the jobs, meaning that it checks that everything is properly configured and rule dependencies can be properly resolved. You will generally get an error message here if the wildcards or `Snakefile` are not properly configured. After the user verifies that the dry run jobs expanded wildcards as expected then the jobs are finally submitted to the cluster workload manager.
 
 ## Usage
 
