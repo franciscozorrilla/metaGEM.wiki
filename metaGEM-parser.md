@@ -28,13 +28,14 @@ elif [ $task == "fastp" ]; then
   fi
 ```
 
-The `submitLocal` or `submitCluster` functions will then use this task-specific string to modify the output of `rule all` in line 22 of the `Snakefile`. Please refer to the [`Snakefile` wiki page](https://github.com/franciscozorrilla/metaGEM/wiki/Snakefile) for more information.
+The `submitLocal` or `submitCluster` functions will then use this task-specific string to modify the output of `rule all` in line 22 of the `Snakefile`:
 
 ```
 # Parse Snakefile rule all (line 22 of Snakefile) input to match output of desired target rule stored in "$string". Note: Hardcoded line number.
 echo "Parsing Snakefile to target rule: $task ... "
 sed  -i "22s~^.*$~        $string~" Snakefile
 ```
+Please refer to the [`Snakefile` wiki page](https://github.com/franciscozorrilla/metaGEM/wiki/Snakefile) for more information.
 
 ### 2. Configuring the `config.yaml` file
 
