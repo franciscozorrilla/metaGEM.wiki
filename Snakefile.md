@@ -45,6 +45,6 @@ DATA_READS_2 = f'{config["path"]["root"]}/{config["folder"]["data"]}/{{IDs}}/{{I
 ```
 
 That is, the `Snakefile` will search for the folder called `dataset` and will take the sub-folder names to be sample IDs.
-For practical purposes we usually delete the raw dataset after quality filtering, especially if working with multiple/large datasets, in which case you should replace the `dataset` folder with `qfiltered`, for example.
+For practical purposes we usually delete the raw dataset after quality filtering, especially if working with multiple/large datasets, in which case you should replace the `dataset` folder with `qfiltered`, for example, inside the `get_ids_from_path_pattern()` function.
 
 Note that the `root` folder is defined in the `config.yaml` file, and is automatically set as the working directory when running the `metaGEM.sh` parser.
