@@ -38,6 +38,10 @@ In the following pages you can find documentation regarding the implementation o
 10. [Pangenome analysis based on MAGs](https://github.com/franciscozorrilla/metaGEM/wiki/Pangenome-analysis-based-on-MAGs)
 11. [Eukaryotic draft bins with EukRep and EukCC](https://github.com/franciscozorrilla/metaGEM/wiki/Eukaryotic-draft-bins-with-EukRep-and-EukCC)
 
+### Binning performance
+
+![image](https://user-images.githubusercontent.com/35606471/112187292-e0d36500-8bf9-11eb-9bab-15d77054d5b1.png)
+
 ## Please cite
 
 While the `metaGEM` publication is currently in the second round of revision please cite the pre-print if you use our pipeline in your research:
