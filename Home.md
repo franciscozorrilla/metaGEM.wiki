@@ -15,7 +15,7 @@ A detailed tutorial of the `metaGEM` core workflow is demonstrated [here](https:
 You can find answers to FAQs [here](https://github.com/franciscozorrilla/metaGEM/wiki/FAQs).
 
 ## Workflow
-The image below shows a modified version of the workflow diagram, this time highlighting the core workflow on the left-hand column and auxiliary or supplementary tools on the right-hand column.
+The image below shows a modified version of the workflow diagram, highlighting the most important parts of the core workflow on the left-hand column and auxiliary or supplementary tools on the right-hand column.
 
 ![metagem_repo_fig 001](https://user-images.githubusercontent.com/35606471/114868780-3280a100-9dee-11eb-8177-661d0164ae3f.png)
 
