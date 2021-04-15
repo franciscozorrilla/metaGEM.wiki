@@ -5,11 +5,13 @@ Clone this repository to your HPC or local computer and run the `env_setup.sh` s
 ```
 git clone https://github.com/franciscozorrilla/metaGEM.git # Download metaGEM repo
 cd metaGEM # Move into metaGEM directory
-rm -r .git # Remove ~250 Mb of uneeded git history files
+rm -r .git # Remove ~250 Mb of unneeded git history files
 bash env_setup.sh # Run automated setup script
 ```
 
-This script will set up 3 conda environments, `metagem`, `metawrap`, and `prokkaroary`, which will be activated as required by Snakemake jobs.
+Press `y` and `Enter` when prompted to remove write-protected files, these are not necessary and just eat your precious space.
+
+This `env_setup.sh` script will prompt you to set up 3 conda environments, `metagem`, `metawrap`, and `prokkaroary`, which will be activated as required by Snakemake jobs. Don't worry, you don't need to install everything right away. You can already start processing you raw sequences with just the `metagem` conda env installed.
 
 ## Tools requiring additional configuration
 
