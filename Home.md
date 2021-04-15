@@ -41,6 +41,7 @@ In the following pages you can find documentation regarding the implementation o
 ### Binning performance
 
 ![image](https://user-images.githubusercontent.com/35606471/112187292-e0d36500-8bf9-11eb-9bab-15d77054d5b1.png)
+![image](https://user-images.githubusercontent.com/35606471/114912559-0b3ec980-9e18-11eb-98bd-3ecc52c25628.png)
 
 ## Please cite
 
