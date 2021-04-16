@@ -49,10 +49,12 @@ Note that this will be done automatically after downloading the toy dataset file
 Make sure to inspect and set up the two config files to ensure smooth `metaGEM` runs:
 
 ### Snakemake configuration 
-The [`config.yaml`](https://github.com/franciscozorrilla/metaGEM/blob/master/config.yaml) handles all the tunable parameters, subfolder names, paths, and more. Please refer to the `config.yaml` [wiki page](https://github.com/franciscozorrilla/metaGEM/wiki/Snakefile-config) for a more in depth look at this config file.
+The [`config.yaml`](https://github.com/franciscozorrilla/metaGEM/blob/master/config.yaml) handles all the tunable parameters, subfolder names, paths, and more. Most importantly, you should make sure that the `scratch` path is properly configured. The `root` path is automatically set by the `metaGEM.sh` parser to be the current working directory. 
+
+Please refer to the `config.yaml` [wiki page](https://github.com/franciscozorrilla/metaGEM/wiki/Snakefile-config) for a more in depth look at this config file.
 
 ### Cluster configuration
-The [`cluster_config.json`](https://github.com/franciscozorrilla/metaGEM/blob/master/cluster_config.json) handles parameters for submitting jobs to the cluster workload manager. Please refer to the `cluster_config.json` [wiki page](https://github.com/franciscozorrilla/metaGEM/wiki/Cluster-config) for a more in depth look at this config file.
+The [`cluster_config.json`](https://github.com/franciscozorrilla/metaGEM/blob/master/cluster_config.json) handles parameters for submitting jobs to the cluster workload manager. Most importantly, you should make sure that the `account` is properly defined to be able to submit jobs to your cluster. Please refer to the `cluster_config.json` [wiki page](https://github.com/franciscozorrilla/metaGEM/wiki/Cluster-config) for a more in depth look at this config file.
 
 ## Tools requiring additional configuration
 
