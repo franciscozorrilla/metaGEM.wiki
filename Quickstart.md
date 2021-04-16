@@ -9,6 +9,11 @@ rm -r .git # Remove ~250 Mb of unneeded git history files
 
 Press `y` and `Enter` when prompted to remove write-protected files, these are not necessary and just eat your precious space.
 
+```
+rm: remove write-protected regular file ‘.git/objects/pack/pack-f4a65f7b63c09419a9b30e64b0e4405c524a5b35.pack’? y
+rm: remove write-protected regular file ‘.git/objects/pack/pack-f4a65f7b63c09419a9b30e64b0e4405c524a5b35.idx’? y
+```
+
 Run the `env_setup.sh` script:
 ```
 bash env_setup.sh # Run automated setup script
