@@ -44,6 +44,16 @@ dataset
 
 Note that this will be done automatically after downloading the toy dataset files.
 
+## Config files
+
+Make sure to inspect and set up the two config files to ensure smooth `metaGEM` runs:
+
+### Snakemake configuration 
+The [`config.yaml`](https://github.com/franciscozorrilla/metaGEM/blob/master/config.yaml) handles all the tunable parameters, subfolder names, paths, and more. Please refer to the `config.yaml` [wiki page](https://github.com/franciscozorrilla/metaGEM/wiki/Snakefile-config) for a more in depth look at this config file.
+
+### Cluster configuration
+The [`cluster_config.json`](https://github.com/franciscozorrilla/metaGEM/blob/master/cluster_config.json) handles parameters for submitting jobs to the cluster workload manager. Please refer to the `cluster_config.json` [wiki page](https://github.com/franciscozorrilla/metaGEM/wiki/Cluster-config) for a more in depth look at this config file.
+
 ## Tools requiring additional configuration
 
 Please note that you will need to set up the following tools/databases to run the complete core metaGEM workflow:
@@ -59,13 +69,3 @@ Please note that you will need to set up the following tools/databases to run th
 ### 3. CPLEX
 
 Unfortunately `CPLEX` cannot be automatically installed in the `env_setup.sh` script, you must install this dependency manually within the metagem conda environment. GEM reconstruction and GEM community simulations require the `IBM CPLEX solver`, which is [free to download with an academic license](https://www.ibm.com/academic/home). Refer to the [`CarveMe`](https://carveme.readthedocs.io/en/latest/installation.html) and [`SMETANA`](https://smetana.readthedocs.io/en/latest/installation.html) installation instructions for further information or troubleshooting. Note: `CPLEX v.12.8` is recommended.
-
-## Config files
-
-Make sure to inspect and set up the two config files to ensure smooth `metaGEM` runs:
-
-### Snakemake configuration 
-The [`config.yaml`](https://github.com/franciscozorrilla/metaGEM/blob/master/config.yaml) handles all the tunable parameters, subfolder names, paths, and more. Please refer to the `config.yaml` [wiki page](https://github.com/franciscozorrilla/metaGEM/wiki/Snakefile-config) for a more in depth look at this config file.
-
-### Cluster configuration
-The [`cluster_config.json`](https://github.com/franciscozorrilla/metaGEM/blob/master/cluster_config.json) handles parameters for submitting jobs to the cluster workload manager. Please refer to the `cluster_config.json` [wiki page](https://github.com/franciscozorrilla/metaGEM/wiki/Cluster-config) for a more in depth look at this config file.
