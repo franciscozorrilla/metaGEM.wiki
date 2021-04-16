@@ -21,6 +21,27 @@ bash env_setup.sh # Run automated setup script
 
 This `env_setup.sh` script will prompt you to set up 3 conda environments, `metagem`, `metawrap`, and `prokkaroary`, which will be activated as required by Snakemake jobs. Don't worry, you don't need to install everything right away. You can already start processing you raw sequences with just the `metagem` conda env installed.
 
+## Checking your installation
+
+To make sure that the basics have been properly configured, you should run the `check` task using the `metaGEM.sh` parser:
+
+```
+bash metaGEM.sh -t check
+```
+
+This will check if conda is installed/available and verify that the environments were properly set up by the `env_setup.sh` script.
+Additionally, this `check` function will prompt you to create results folders if they are not already present.
+Finally, this task will check if any sequencing files are present in the dataset folder, prompting the user to the either organize already existing files into sample-specific subfolders or to download a small [toy dataset](https://zenodo.org/record/3534949/). 
+
+Note that `metaGEM` expects data files to be organized into sample specific subdirectories within the `dataset` folder:
+
+```
+dataset
+└── {SAMPLE_ID}
+    ├── {SAMPLE_ID}_R1.fastq.gz
+    └── {SAMPLE_ID}_R2.fastq.gz
+```
+
 ## Tools requiring additional configuration
 
 Please note that you will need to set up the following tools/databases to run the complete core metaGEM workflow:
@@ -36,22 +57,6 @@ Please note that you will need to set up the following tools/databases to run th
 ### 3. CPLEX
 
 Unfortunately `CPLEX` cannot be automatically installed in the `env_setup.sh` script, you must install this dependency manually within the metagem conda environment. GEM reconstruction and GEM community simulations require the `IBM CPLEX solver`, which is [free to download with an academic license](https://www.ibm.com/academic/home). Refer to the [`CarveMe`](https://carveme.readthedocs.io/en/latest/installation.html) and [`SMETANA`](https://smetana.readthedocs.io/en/latest/installation.html) installation instructions for further information or troubleshooting. Note: `CPLEX v.12.8` is recommended.
-
-## Testing your installation
-
-To make sure that the basics have been properly configured, you can try running some simple Snakefile rules using the `metaGEM.sh` parser.
-
-For example, if you want to create subfolders for intermediate/result files, one can use:
-
-```
-bash metaGEM.sh -t createFolders
-```
-
-Next, assuming you have downloaded a number of paired end reads into the `dataset` folder, one can organize the folder into sample-specific subfolders using the following:
-
-```
-bash metaGEM.sh -t organizeData
-```
 
 ## Config files
 
