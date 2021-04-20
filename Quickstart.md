@@ -49,7 +49,6 @@ dataset/
 .
 .
 .
-
 ```
 
 Note that this will be done automatically after downloading the toy dataset files.
