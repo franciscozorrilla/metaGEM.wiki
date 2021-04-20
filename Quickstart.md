@@ -36,10 +36,20 @@ Finally, this task will check if any sequencing files are present in the dataset
 `metaGEM` expects data files to be organized into sample specific subdirectories within the `dataset` folder:
 
 ```
-dataset
-└── {SAMPLE_ID}
-    ├── {SAMPLE ID}_R1.fastq.gz
-    └── {SAMPLE ID}_R2.fastq.gz
+dataset/
+└── {SAMPLE ID 1}/
+    ├── {SAMPLE ID 1}_R1.fastq.gz
+    └── {SAMPLE ID 1}_R2.fastq.gz
+└── {SAMPLE ID 2}/
+    ├── {SAMPLE ID 2}_R1.fastq.gz
+    └── {SAMPLE ID 2}_R2.fastq.gz
+└── {SAMPLE ID 3}
+    ├── {SAMPLE ID 3}_R1.fastq.gz
+    └── {SAMPLE ID 3}_R2.fastq.gz
+.
+.
+.
+
 ```
 
 Note that this will be done automatically after downloading the toy dataset files.
