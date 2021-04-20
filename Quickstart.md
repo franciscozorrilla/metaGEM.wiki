@@ -38,8 +38,8 @@ Finally, this task will check if any sequencing files are present in the dataset
 ```
 dataset
 └── {SAMPLE_ID}
-    ├── {SAMPLE_ID}_R1.fastq.gz
-    └── {SAMPLE_ID}_R2.fastq.gz
+    ├── {SAMPLE ID}_R1.fastq.gz
+    └── {SAMPLE ID}_R2.fastq.gz
 ```
 
 Note that this will be done automatically after downloading the toy dataset files.
