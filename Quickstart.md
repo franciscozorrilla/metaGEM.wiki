@@ -43,7 +43,7 @@ dataset/
 └── {SAMPLE ID 2}/
     ├── {SAMPLE ID 2}_R1.fastq.gz
     └── {SAMPLE ID 2}_R2.fastq.gz
-└── {SAMPLE ID 3}
+└── {SAMPLE ID 3}/
     ├── {SAMPLE ID 3}_R1.fastq.gz
     └── {SAMPLE ID 3}_R2.fastq.gz
 .
