@@ -19,7 +19,19 @@ Run the `env_setup.sh` script:
 bash env_setup.sh # Run automated setup script
 ```
 
-This `env_setup.sh` script will prompt you to set up 3 conda environments, `metagem`, `metawrap`, and `prokkaroary`, which will be activated as required by Snakemake jobs. Don't worry, you don't need to install everything right away. You can already start processing you raw sequences with just the `metagem` conda env installed.
+This `env_setup.sh` script will prompt you to set up 4 conda environments in the `envs/` folder: 
+- `mamba`
+   * Only used for installing mamba and setting up subsequent environments from recipe files
+- `metagem` 
+   * Contains most `metaGEM` core workflow tools
+   * Python 3
+- `metawrap` 
+   * Contains only `metaWRAP` and its dependencies
+   * Python 2
+- `prokkaroary`
+   * Contains bonus tools
+
+Don't worry, you don't need to install everything right away. You can already start processing you raw sequences with just the `metagem` conda env installed.
 
 ## Checking your installation
 
