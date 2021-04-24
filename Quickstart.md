@@ -35,7 +35,7 @@ Don't worry, you don't need to install everything right away. You can already st
 
 ## Checking your installation
 
-To make sure that the basics have been properly configured, you should run the `check` task using the `metaGEM.sh` parser:
+To make sure that the basics have been properly configured, run the `check` task using the `metaGEM.sh` parser:
 
 ```
 bash metaGEM.sh -t check
