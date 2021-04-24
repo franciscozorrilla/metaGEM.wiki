@@ -45,7 +45,7 @@ This will check if conda is installed/available and verify that the environments
 Additionally, this `check` function will prompt you to create results folders if they are not already present.
 Finally, this task will check if any sequencing files are present in the dataset folder, prompting the user to the either organize already existing files into sample-specific subfolders or to download a small [toy dataset](https://zenodo.org/record/3534949/). 
 
-`metaGEM` expects data files to be organized into sample specific subdirectories within the `dataset` folder:
+`metaGEM` expects data files to be organized into sample specific subdirectories within the `dataset` folder, note that this will be done automatically after downloading the toy dataset files:
 
 ```
 dataset/
@@ -61,14 +61,15 @@ dataset/
 .
 .
 .
+```
+The conda environments will be set up under the `/envs` folder:
+```
 envs/
 ├── mamba/
 ├── metagem/
 ├── metawrap/
 └── prokkaroary/
 ```
-
-Note that this will be done automatically after downloading the toy dataset files.
 
 ## Config files
 
