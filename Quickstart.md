@@ -57,7 +57,13 @@ envs/
 ```
 ## Input data
 
-`metaGEM` expects data files to be organized into sample specific subdirectories within the `dataset` folder, note that this will be done automatically after downloading the toy dataset files:
+`metaGEM` expects data files to be organized into sample specific subdirectories within the `dataset` folder, note that this will be done automatically after downloading the toy dataset files. Alternatively, users can dump all fastq files in the `dataset` folder and run the `metaGEM` task `organizeData`: 
+
+```
+bash metaGEM.sh --task organizeData
+```
+
+This is how the dataset folder should look:
 
 ```
 dataset/
@@ -73,6 +79,11 @@ dataset/
 .
 .
 .
+```
+Note that the `organizeData` task expects that your samples are named according to the following scheme: 
+
+```
+{SAMPLE ID}_R{1|2}.fastq.gz, e.g. ERR260137_R1.fastq.gz, ERR260137_R2.fastq.gz, ERR260138_R1.fastq.gz, etc.
 ```
 
 ## Config files
