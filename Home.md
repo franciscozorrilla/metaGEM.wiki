@@ -40,6 +40,8 @@ In the following pages you can find documentation regarding the implementation o
 
 ### Binning performance
 
+The following image is adapted from supplementary figure 2 of the metaGEM manuscript, highlighting the advantage of using the bin refinement and reassembly technique. It can also serve as somewhat anecdotal yet quantitative comparison of binning tool performances:
+
 ![image](https://user-images.githubusercontent.com/35606471/114912559-0b3ec980-9e18-11eb-98bd-3ecc52c25628.png)
 
 ## Please cite
