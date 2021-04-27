@@ -15,7 +15,7 @@ A detailed tutorial of the `metaGEM` core workflow is demonstrated [here](https:
 You can find answers to FAQs [here](https://github.com/franciscozorrilla/metaGEM/wiki/FAQs).
 
 ## Workflow
-The workflow below adapted from Figure 1 of the `metaGEM` manuscript:
+The workflow below is adapted from Figure 1 of the `metaGEM` manuscript:
 
 ![metawrapfigs_v2 002](https://user-images.githubusercontent.com/35606471/103545679-ceb71580-4e99-11eb-9862-084115121980.jpeg)
 
