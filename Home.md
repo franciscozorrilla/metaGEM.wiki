@@ -15,9 +15,9 @@ A detailed tutorial of the `metaGEM` core workflow is demonstrated [here](https:
 You can find answers to FAQs [here](https://github.com/franciscozorrilla/metaGEM/wiki/FAQs).
 
 ## Workflow
-The image below shows a modified version of the workflow diagram, highlighting the most important parts of the core workflow on the left-hand column and auxiliary or supplementary tools on the right-hand column.
+The workflow below adapted from Figure 1 of the `metaGEM` manuscript:
 
-![metawrapfigs_final 001](https://user-images.githubusercontent.com/35606471/114914819-b2246500-9e1a-11eb-8daa-3860ec92af30.jpeg)
+![metawrapfigs_v2 002](https://user-images.githubusercontent.com/35606471/103545679-ceb71580-4e99-11eb-9862-084115121980.jpeg)
 
 In the following pages you can find documentation regarding the implementation of each tool within the Snakefile. For a more hands on demonstration of *how* to use `metaGEM` please see the tutorial above.
 
