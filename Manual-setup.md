@@ -3,9 +3,28 @@ You can manually set up the environments with the following chunks of code.
 ### `metaGEM`
 Conda can take *ages* to solve environment dependencies when installing many tools at once, we can use [mamba](https://github.com/mamba-org/mamba) instead for faster installation:
 ```
-conda create -n metagem mamba
-source activate metagem
-mamba install python snakemake fastp megahit bwa samtools=1.9 kallisto concoct=1.1 metabat2 maxbin2 gtdbtk eukrep eukcc smeg motus
+# Clone metaGEM repo
+git clone https://github.com/franciscozorrilla/metaGEM.git
+
+# Move into metaGEM folder
+cd metaGEM
+
+# Create mamba env for faster installation
+conda create -n mamba mamba
+
+# Activate mamba env
+source activate mamba
+
+# Preferred method for creating metaGEM env using recipe .yml file
+mamba env create --prefix ./envs/metagem -f envs/metaGEM_env.yml
+
+# Alternatively metaGEM env setup, note that the line below is commented out
+#mamba install python snakemake fastp megahit bwa samtools=1.9 kallisto concoct=1.1 metabat2 maxbin2 gtdbtk eukrep eukcc smeg motus
+
+# Deactivate mamba env and activate metaGEM env
+source deactivate && source activate envs/metagem
+
+# Install pip tools
 pip install --user memote carveme smetana
 ```
 
