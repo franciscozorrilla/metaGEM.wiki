@@ -35,6 +35,10 @@ conda create -n metawrap
 source activate metawrap
 conda install -c ursky metawrap-mg=1.3.2
 ```
+Or using the conda recipe file:
+```
+env create --prefix ./envs/metawrap -f envs/metaWRAP_env.yml
+```
 
 ### `prokka-roary`
 These *bonus* pangenome analysis tools caused version conflicts with the core tools in the `metagem` environment
@@ -42,6 +46,10 @@ These *bonus* pangenome analysis tools caused version conflicts with the core to
 conda create -n prokkaroary
 source activate prokkaroary
 conda install prokka roary
+```
+Or using the conda recipe file:
+```
+env create --prefix ./envs/prokkaroary -f envs/prokkaroary_env.yml
 ```
 
 ### Note that you will still have to install the three dependencies described in the [quickstart guide](https://github.com/franciscozorrilla/metaGEM/wiki/Quickstart).
