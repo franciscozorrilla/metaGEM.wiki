@@ -33,6 +33,8 @@ This `env_setup.sh` script will prompt you to set up 4 conda environments in the
 
 Don't worry, you don't need to install everything right away. You can already start processing you raw sequences with just the `metagem` conda env installed.
 
+If you run into issues with the automated installation please refer to the [manual installation page](https://github.com/franciscozorrilla/metaGEM/wiki/Manual-setup).
+
 ## Checking your installation
 
 To make sure that the basics have been properly configured, run the `check` task using the `metaGEM.sh` parser:
