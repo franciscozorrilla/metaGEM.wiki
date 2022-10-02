@@ -50,6 +50,6 @@ While the `metaGEM` publication is currently in the second round of revision ple
 
 ```
 metaGEM: reconstruction of genome scale metabolic models directly from metagenomes
-Francisco Zorrilla, Kiran R. Patil, Aleksej Zelezniak
-bioRxiv 2020.12.31.424982; doi: https://doi.org/10.1101/2020.12.31.424982 
+Francisco Zorrilla, Filip Buric, Kiran R Patil, Aleksej Zelezniak
+Nucleic Acids Research, 2021; gkab815, https://doi.org/10.1093/nar/gkab815
 ```
