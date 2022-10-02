@@ -46,8 +46,6 @@ The following image is adapted from supplementary figure 2 of the metaGEM manusc
 
 ## Please cite
 
-While the `metaGEM` publication is currently in the second round of revision please cite the pre-print if you use our pipeline in your research:
-
 ```
 metaGEM: reconstruction of genome scale metabolic models directly from metagenomes
 Francisco Zorrilla, Filip Buric, Kiran R Patil, Aleksej Zelezniak
