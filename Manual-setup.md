@@ -10,10 +10,13 @@ git clone https://github.com/franciscozorrilla/metaGEM.git
 cd metaGEM
 
 # Create mamba env for faster installation
-conda create -n mamba mamba
+conda create -n mamba
 
 # Activate mamba env
 source activate mamba
+
+# Installl mamba in env
+conda install -c conda-forge mamba
 
 # Preferred method for creating metaGEM env using recipe .yml file
 mamba env create --prefix ./envs/metagem -f envs/metaGEM_env.yml
