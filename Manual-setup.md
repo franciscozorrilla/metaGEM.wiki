@@ -22,7 +22,7 @@ conda install -c conda-forge mamba
 mamba env create --prefix ./envs/metagem -f envs/metaGEM_env.yml
 
 # Alternatively metaGEM env setup, note that the line below is commented out
-#mamba install python snakemake fastp megahit bwa samtools=1.9 kallisto concoct=1.1 metabat2 maxbin2 gtdbtk eukrep eukcc smeg motus
+#mamba install python "snakemake>=5.10.0,<5.31.1" fastp megahit bwa samtools=1.9 kallisto concoct=1.1 metabat2 maxbin2 gtdbtk eukrep eukcc smeg motus
 
 # Deactivate mamba env and activate metaGEM env
 source deactivate && source activate envs/metagem
