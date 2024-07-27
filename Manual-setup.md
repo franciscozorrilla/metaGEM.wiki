@@ -1,3 +1,5 @@
+### ❗Please refer to main README [installation one-liner](https://github.com/franciscozorrilla/metaGEM?tab=readme-ov-file#%EF%B8%8F-installation) or the detailed [setup guide](https://github.com/franciscozorrilla/metaGEM/tree/master/config) for recommended installation❗
+
 You can manually set up the environments with the following chunks of code.
 
 ### `metaGEM`
